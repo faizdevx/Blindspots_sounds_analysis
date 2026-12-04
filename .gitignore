@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+features/
+*.wav
+*.zip
+android/deps/
+android/build/
+android/*.keystore
+*.idsig

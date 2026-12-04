@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- BendEar icon: a blind bend seen from above. Your car (blue) drives up the road,
+     a block hides the vehicle around the corner (amber), and its sound comes over the block. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- shrink to 75% and centre, so the whole scene sits inside the round mask -->
+    <group android:pivotX="60" android:pivotY="66" android:scaleX="0.75" android:scaleY="0.75"
+        android:translateX="-6" android:translateY="-12">
+    <!-- the road, turning right -->
+    <path android:pathData="M34,130 L34,70 Q34,46 58,46 L130,46"
+        android:strokeColor="#DCE6F2" android:strokeWidth="13"
+        android:strokeLineJoin="round" android:fillColor="#00000000" />
+    <!-- centre line -->
+    <path android:pathData="M34,112 L34,104 M34,96 L34,88 M34,80 L34,72 M38,58 Q41,52 46,50 M56,46 L64,46 M72,46 L76,46 M96,46 L104,46 M112,46 L120,46"
+        android:strokeColor="#0E1726" android:strokeWidth="1.6"
+        android:strokeLineCap="round" android:fillColor="#00000000" />
+    <!-- the block that hides the corner -->
+    <path android:pathData="M48,56 L76,56 Q80,56 80,60 L80,86 Q80,90 76,90 L48,90 Q44,90 44,86 L44,60 Q44,56 48,56 Z"
+        android:fillColor="#2C4268" />
+    <!-- hidden vehicle -->
+    <path android:pathData="M80,41 L90,41 Q92,41 92,43 L92,49 Q92,51 90,51 L80,51 Q78,51 78,49 L78,43 Q78,41 80,41 Z"
+        android:fillColor="#FFB020" />
+    <!-- its sound, coming over the block -->
+    <path android:pathData="M77.4,55.7 A10,10 0 0 1 70.3,48.6"
+        android:strokeColor="#FFB020" android:strokeWidth="4.2"
+        android:strokeLineCap="round" android:fillColor="#00000000" />
+    <path android:pathData="M75.6,62.4 A17,17 0 0 1 63.6,50.4"
+        android:strokeColor="#FFB020" android:strokeWidth="4.2" android:strokeAlpha="0.8"
+        android:strokeLineCap="round" android:fillColor="#00000000" />
+    <path android:pathData="M73.8,69.2 A24,24 0 0 1 56.8,52.2"
+        android:strokeColor="#FFB020" android:strokeWidth="4.2" android:strokeAlpha="0.55"
+        android:strokeLineCap="round" android:fillColor="#00000000" />
+    <!-- you -->
+    <path android:pathData="M31,76 L37,76 Q39,76 39,78 L39,88 Q39,90 37,90 L31,90 Q29,90 29,88 L29,78 Q29,76 31,76 Z"
+        android:fillColor="#5AA9FF" />
+    </group>
+</vector>
